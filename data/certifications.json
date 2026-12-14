@@ -90,6 +90,24 @@
 		"proof": "https://www.credly.com/badges/189d78f4-eee6-424d-b0da-358e59cdcd7d"
 	},
 	{
+		"name": "AWS Application Networking Demonstrated",
+		"description": "AWS Application Networking Demonstrated",
+		"badge": "./img/aws-application-networking-demonstrated.png",
+		"proof": "https://www.credly.com/earner/earned/badge/f7f88fa5-d105-43af-bed5-c6dbf9aea7ad"
+	},
+	{
+		"name": "AWS Incident Response Demonstrated",
+		"description": "AWS Incident Response Demonstrated",
+		"badge": "./img/aws-incident-response-demonstrated.png",
+		"proof": "https://www.credly.com/earner/earned/badge/4091388f-1718-4bb2-ab17-13071c646dbf"
+	},
+	{
+		"name": "AWS Serverless Demonstrated",
+		"description": "AWS Serverless Demonstrated",
+		"badge": "./img/aws-serverless-demonstrated.png",
+		"proof": "https://www.credly.com/earner/earned/badge/d3672f98-4ff7-4e84-9469-75b57d3a9fca"
+	},
+	{
 		"name": "Claude Certified Associate - Foundations",
 		"description": "Claude Certified Associate - Foundations",
 		"badge": "./img/claude-certified-associate-foundations.png",
