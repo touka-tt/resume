@@ -90,6 +90,12 @@
 		"proof": "https://www.credly.com/badges/189d78f4-eee6-424d-b0da-358e59cdcd7d"
 	},
 	{
+		"name": "AWS MLOps Demonstrated",
+		"description": "AWS MLOps Demonstrated",
+		"badge": "./img/aws-mlops-demonstrated.png",
+		"proof": "https://www.credly.com/earner/earned/badge/0e0ea99b-0616-4166-9e41-97c0b990e700"
+	},
+	{
 		"name": "AWS Application Networking Demonstrated",
 		"description": "AWS Application Networking Demonstrated",
 		"badge": "./img/aws-application-networking-demonstrated.png",
